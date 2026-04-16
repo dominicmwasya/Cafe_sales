@@ -175,10 +175,8 @@ cafe-sales-analytics/
 
 ## Screenshots
 
-> Add screenshots of your three dashboard pages here
+![image alt](https://github.com/dominicmwasya/Cafe_sales/blob/4bfb208cbd00ac9a5e7a4d8dd1863dbf96fc6b9d/Page%201%20.png)
 
----
+![image alt](https://github.com/dominicmwasya/Cafe_sales/blob/4bfb208cbd00ac9a5e7a4d8dd1863dbf96fc6b9d/Page%202.png)
 
-## Author
-
-Built as a portfolio project demonstrating end-to-end data analytics — from raw dirty data through SQL cleaning to interactive business dashboard.
+![image alt](https://github.com/dominicmwasya/Cafe_sales/blob/4bfb208cbd00ac9a5e7a4d8dd1863dbf96fc6b9d/Page%203.png)
